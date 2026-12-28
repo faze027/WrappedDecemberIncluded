@@ -368,9 +368,11 @@ const SLIDES = [
 
   { bg: 'var(--purple)', dur: 11, html: `
     ${stack('3ALAM', ['var(--violet)', 'var(--violet)', 'var(--violet)'], 'left:-4cqw;bottom:-4cqw;opacity:.3')}
-    <div class="kicker a">${D.december.lesson.when} · the Arabic lesson</div>
+    <div class="kicker a">The Arabic lesson</div>
+    <div class="h a" style="--i:1;white-space:nowrap;font-size:10.4cqw"><span class="hl">${D.december.lesson.when}</span></div>
     <div class="big a" style="--i:1" data-count="${D.december.lesson.L + D.december.lesson.F}">0</div>
-    <div class="h s a" style="--i:1">voice notes in<br><span class="hl">two hours</span></div>
+    <div class="h s a" style="--i:1">voice notes<br>in one night</div>
+    <div class="p s a" style="--i:2">All on <b>Tuesday, ${D.december.lesson.when}</b>, from 8:50 to 10:59 pm Fayez's time.</div>
     ${vs([['Leona', D.december.lesson.L, D.december.lesson.L, 'var(--pink)'], ['Fayez', D.december.lesson.F, D.december.lesson.L, 'var(--lime)']])}
     <div class="p s a" style="--i:4"><b>Leona's Arabic:</b> "+85%", then "THATS CRAZY GOOD".<br><b>Fayez's Albanian:</b> "Imma a hopeless case bre".</div>
     <div class="grow"></div>
